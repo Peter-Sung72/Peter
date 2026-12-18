@@ -1,0 +1,17 @@
+{
+  "name": "엔화 원화 계산기",
+  "short_name": "엔화계산기",
+  "description": "일본 가격을 한국 돈으로 바로 계산해요. 세금, 할인, 카드 수수료까지.",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#1c2754",
+  "theme_color": "#1c2754",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
